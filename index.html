@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DotBeat Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; background: #f6f7f8; color: #1c1f24; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 .4rem; }
+  .date { color: #5a6470; margin: 0 0 1.5rem; }
+  .lead { font-size: 1.05rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin: .35rem 0; }
+  code { background: #e8ebee; padding: .05rem .3rem; border-radius: 4px; font-size: .92em; }
+  a { color: #0b6bcb; }
+  .fill { background: #ffe8a3; padding: .1rem .35rem; border-radius: 4px; font-weight: 600; }
+  footer { margin-top: 2.5rem; color: #5a6470; font-size: .9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #14171b; color: #e6e9ec; }
+    .date, footer { color: #9aa4b0; }
+    code { background: #262b32; }
+    a { color: #7cb8ff; }
+    .fill { background: #4a3c10; color: #ffe9a8; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>DotBeat Privacy Policy</h1>
+  <p class="date"><strong>Effective date:</strong> December 30, 2026</p>
+
+  <p class="lead">DotBeat is a watch face complication for Wear OS. It shows decimal day time ("@123") on your watch face.</p>
+
+  <h2>Data we collect</h2>
+  <p>DotBeat does not collect, store, or share any personal data. The app has no internet permission and no user account. It does not use analytics, ads, or crash reporting services.</p>
+
+  <h2>Permissions and what they are used for</h2>
+  <ul>
+    <li><strong>Alarms</strong> (<code>USE_EXACT_ALARM</code>, <code>SCHEDULE_EXACT_ALARM</code>): to refresh the value when the decimal day time changes, about every 86 seconds.</li>
+    <li><strong>Start at boot</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): to restart the update timer after the watch restarts.</li>
+  </ul>
+  <p>DotBeat does not read health data, location, contacts, messages, photos, microphone, or any other personal information.</p>
+
+  <h2>Data stored on the watch</h2>
+  <p>DotBeat keeps one local value in the app's private storage on the watch: the time of the last update request from the watch face, so it knows when to stop updating while the complication is not in use. This value stays on the watch and is never sent anywhere.</p>
+
+  <h2>Third parties</h2>
+  <p>DotBeat does not share data with third parties.</p>
+
+  <h2>Children's privacy</h2>
+  <p>DotBeat does not collect data from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If a future version changes how DotBeat handles data, this page will be updated before that version is released.</p>
+
+  <h2>Contact</h2>
+  <!-- To add the contact email: replace the placeholder below with your address,
+       for example:  <a href="mailto:you@example.com">you@example.com</a>  -->
+  <p>Questions about this policy: <span class="fill">[ADD CONTACT EMAIL]</span></p>
+
+  <footer>DotBeat is not affiliated with or endorsed by Swatch AG. Swatch is a trademark of Swatch AG.</footer>
+</main>
+</body>
+</html>
